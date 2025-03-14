@@ -68,7 +68,6 @@ export async function listRefs(
     ...context.repo,
     ref: `tags/${tagPrefix}`,
   });
-  console.log(refs.data);
 
   return refs.data.map((ref: Ref) => ({
     name: ref.ref.replace('refs/tags/', ''),
